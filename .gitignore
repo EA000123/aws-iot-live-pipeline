@@ -1,0 +1,8 @@
+*.pem
+*.key
+*.crt
+*.cert
+*cred*
+flows_cred.json
+.env
+*.csv
